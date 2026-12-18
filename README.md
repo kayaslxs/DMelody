@@ -49,7 +49,7 @@ All required dependencies are listed in `requirements.txt`.
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/DMelody.git
+git clone https://github.com/kayaslxs/DMelody.git
 ```
 
 Navigate to the project directory:
