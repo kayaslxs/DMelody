@@ -1,0 +1,14 @@
+{
+  "sample_rate": 0,
+  "hop_size": 256,
+  "frame_size": 2048,
+  "min_frequency": 180.0,
+  "max_frequency": 1500.0,
+  "rms_threshold": 0.004,
+  "yin_threshold": 0.18,
+  "confidence_threshold": 0.82,
+  "attack_frames": 2,
+  "release_ms": 100.0,
+  "max_note_cents": 60.0,
+  "latency": "low"
+}
